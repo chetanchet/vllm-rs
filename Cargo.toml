@@ -1,0 +1,18 @@
+[package]
+name = "vllm-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A modular vLLM-inspired LLM inference engine in pure Rust"
+license = "MIT"
+
+[lib]
+name = "vllm_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vllm-rs"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

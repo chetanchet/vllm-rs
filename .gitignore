@@ -1,0 +1,8 @@
+target/
+.toolchain/
+*.log
+.DS_Store
+*.safetensors
+*.bin
+*.gguf
+tmp/
